@@ -3,9 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mostafarabee742-create&label=Profile%20views&color=0e75b6&style=flat" alt="mostafarabee742-create" /> </p>
 
-- 🌱 I’m currently learning **python , sql , Excel , power bi , Tableau**
+- 🔭 I’m currently working on:**End-to-end data analysis projects focused on business insights using SQL, Python, Excel, and Power BI.**
 
-- 💬 Ask me about **Data analyst**
+- 👯 I’m looking to collaborate on:**Real-world data analysis and business intelligence projects.**  
+  
+- 💬 Ask me about: **Data cleaning, exploratory data analysis, KPIs, and dashboards.**  
 
 - 📫 How to reach me **mostafarabee742@gmail.com**
 
